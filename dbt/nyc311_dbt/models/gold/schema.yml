@@ -11,7 +11,8 @@ models:
         tests:
           - not_null
           - accepted_values:
-              values: ["MANHATTAN", "BROOKLYN", "QUEENS", "BRONX", "STATEN ISLAND"]
+                arguments:
+                   values: ["MANHATTAN", "BROOKLYN", "QUEENS", "BRONX", "STATEN ISLAND"]
       - name: total_requests
         tests:
           - not_null
