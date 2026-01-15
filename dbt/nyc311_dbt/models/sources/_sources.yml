@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+  - name: nyc311
+    database: civic-311-data-platform
+    schema: nyc311_silver
+    tables:
+      - name: requests_clean
+

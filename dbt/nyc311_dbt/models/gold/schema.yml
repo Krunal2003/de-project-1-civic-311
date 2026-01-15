@@ -1,0 +1,28 @@
+version: 2
+
+models:
+  - name: gold_daily_borough
+    description: "Daily NYC 311 request volume by borough."
+    columns:
+      - name: created_date
+        tests:
+          - not_null
+      - name: borough
+        tests:
+          - not_null
+          - accepted_values:
+              values: ["MANHATTAN", "BROOKLYN", "QUEENS", "BRONX", "STATEN ISLAND"]
+      - name: total_requests
+        tests:
+          - not_null
+
+  - name: gold_top_complaints_30d
+    description: "Top 20 complaint types over the last 30 days."
+    columns:
+      - name: complaint_type
+        tests:
+          - not_null
+      - name: total_requests
+        tests:
+          - not_null
+
