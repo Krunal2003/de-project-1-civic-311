@@ -1,21 +1,22 @@
 # Python
+.venv/
 __pycache__/
 *.pyc
-.venv/
+*.pyo
 
-# Environment variables
-.env
-
-# Secrets
-secrets/
+# Mac
+.DS_Store
 
 # dbt
-dbt/target/
-dbt/dbt_packages/
-dbt/logs/
+dbt/nyc311_dbt/target/
+dbt/nyc311_dbt/dbt_packages/
+dbt/nyc311_dbt/logs/
 
-# Airflow
-orchestration/airflow/logs/
+# Local secrets
+.env
+.env.*
+profiles.yml
+profiles.cloudrun.yml
 
-# OS
-.DS_Store
+# Misc
+logs/

@@ -3,7 +3,6 @@ version: 2
 sources:
   - name: nyc311
     database: civic-311-data-platform
-    schema: nyc311_silver
+    schema: nyc311_bronze
     tables:
-      - name: requests_clean
-
+      - name: requests_raw_ext

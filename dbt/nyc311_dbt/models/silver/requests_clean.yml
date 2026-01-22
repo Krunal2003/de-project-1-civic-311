@@ -1,0 +1,16 @@
+version: 2
+
+models:
+  - name: requests_clean
+    description: "Silver layer: typed, cleaned, deduplicated NYC 311 requests"
+    columns:
+      - name: unique_key
+        tests:
+          - not_null
+          - unique
+      - name: ingested_at
+        tests:
+          - not_null
+      - name: created_ts
+        tests:
+          - not_null

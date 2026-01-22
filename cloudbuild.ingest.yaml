@@ -1,0 +1,11 @@
+steps:
+  - name: 'gcr.io/cloud-builders/docker'
+    args:
+      - 'build'
+      - '-f'
+      - 'docker/ingest.Dockerfile'
+      - '-t'
+      - 'us-central1-docker.pkg.dev/civic-311-data-platform/nyc311/nyc311-ingest:latest'
+      - '.'
+images:
+  - 'us-central1-docker.pkg.dev/civic-311-data-platform/nyc311/nyc311-ingest:latest'
